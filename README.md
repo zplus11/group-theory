@@ -1,0 +1,81 @@
+# wfr-g
+
+My contributions to the [Wolfram Function Repository](https://resources.wolframcloud.com/FunctionRepository/) related to group theoretic functionalities. The source codes for each function are available in [wl](wl/).
+
+### AbelianGroupQ
+
+- `AbelianGroupQ[group]` checks whether `group` is Abelian.
+
+### CompositionSeries
+
+- `CompositionSeries[group]` finds the composition series of `group`.
+
+### DerivedSubgroup
+
+- `DerivedSubgroup[group]` finds the derived subgroup of `group`.
+
+### GroupAbelianInvariants
+
+- `GroupAbelianInvariants[group]` finds the Abelian invariants of `group`.
+
+### GroupCenter
+
+- `GroupCenter[group]` finds the center of `group`.
+
+### GroupCore
+
+- `GroupCore[group, subgroup]` finds the normal core of `subgroup` in `group`.
+
+### GroupCyclicQ
+
+- `GroupCyclicQ[group]` checks whether `group` is cyclic.
+
+### GroupDirectProduct
+
+- `GroupDirectProduct[group1, group2, ...]` constructs the direct product of `group1`, `group2`, ...
+
+### GroupHomomorphism
+
+- `GroupHomomorphism[group1, group2, images]` constructs the group homomorphism from `group1` to `group2` specified by `images`.
+
+> `images` specify the image of generators of `group1` and can be passed using an association or an ordered list.
+
+### GroupIntersection
+
+- `GroupIntersection[group1, group2, ...]` returns the intersection of `group1`, `group2`, ...
+
+### GroupTransitiveQ
+
+- `GroupTransitiveQ[group]` checks whether `group` acts transitively on its natural permutation domain.
+- `GroupTransitiveQ[group, domain]` checks whether `group` acts transitively on `domain`.
+- `GroupTransitiveQ[group, k]` checks whether `group` is `k`-transitive on its natural permutation domain.
+- `GroupTransitiveQ[group, domain, k]` checks whether `group` is `k`-transitive on `domain`.
+
+### LowerCentralSeries
+
+- `LowerCentralSeries[group]` finds the lower central series of `group`.
+
+### MinimalGeneratingGroup
+
+- `MinimalGeneratingGroup[group]` returns the minimal generating group of `group`.
+
+### MultiplicativeGroup
+
+- `MultiplicativeGroup[n]` calculates the multiplicative group of integers modulo `n`.
+
+### NilpotentGroupQ
+
+- `NilpotentGroupQ[group]` checks whether `group` is nilpotent.
+
+### NormalClosure
+
+- `NormalClosure[group, subgroup]` finds the normal closure of `subgroup` in `group`.
+- `NormalClosure[group, subset]` finds the normal closure of `subset` in `group`.
+
+### NormalSubgroupQ
+
+- `NormalSubgroupQ[group, subgroup]` checks whether `subgroup` is normal in `group`.
+
+### RightCosetRepresentatives
+
+- `RightCosetRepresentatives[group, subgroup]` returns the right coset representatives of `subgroup` in `group`.
