@@ -1,22 +1,32 @@
-# wfr-g
+# Group theory bundle
 
 My contributions to the [Wolfram Function Repository](https://resources.wolframcloud.com/FunctionRepository/) related to group theoretic functionalities. The source codes for each function are available in [wl](wl/).
+
+### AbelianGroupInvariants
+
+- `AbelianGroupInvariants[group]` finds the Abelian invariants of `group`.
 
 ### AbelianGroupQ
 
 - `AbelianGroupQ[group]` checks whether `group` is Abelian.
 
+### AllSubgroups
+
+- `AllSubgroups[group]` finds all subgroups of `group`.
+
+> This only works for small groups (naturally), though is reasonably fast. It is also very optimised. It is also completely AI written, so I do not maintain it. Also, it is not on the repository.
+
 ### CompositionSeries
 
 - `CompositionSeries[group]` finds the composition series of `group`.
 
+### CyclicGroupQ
+
+- `CyclicGroupQ[group]` checks whether `group` is cyclic.
+
 ### DerivedSubgroup
 
 - `DerivedSubgroup[group]` finds the derived subgroup of `group`.
-
-### GroupAbelianInvariants
-
-- `GroupAbelianInvariants[group]` finds the Abelian invariants of `group`.
 
 ### GroupCenter
 
@@ -25,10 +35,6 @@ My contributions to the [Wolfram Function Repository](https://resources.wolframc
 ### GroupCore
 
 - `GroupCore[group, subgroup]` finds the normal core of `subgroup` in `group`.
-
-### GroupCyclicQ
-
-- `GroupCyclicQ[group]` checks whether `group` is cyclic.
 
 ### GroupDirectProduct
 
@@ -43,13 +49,6 @@ My contributions to the [Wolfram Function Repository](https://resources.wolframc
 ### GroupIntersection
 
 - `GroupIntersection[group1, group2, ...]` returns the intersection of `group1`, `group2`, ...
-
-### GroupTransitiveQ
-
-- `GroupTransitiveQ[group]` checks whether `group` acts transitively on its natural permutation domain.
-- `GroupTransitiveQ[group, domain]` checks whether `group` acts transitively on `domain`.
-- `GroupTransitiveQ[group, k]` checks whether `group` is `k`-transitive on its natural permutation domain.
-- `GroupTransitiveQ[group, domain, k]` checks whether `group` is `k`-transitive on `domain`.
 
 ### LowerCentralSeries
 
@@ -79,3 +78,10 @@ My contributions to the [Wolfram Function Repository](https://resources.wolframc
 ### RightCosetRepresentatives
 
 - `RightCosetRepresentatives[group, subgroup]` returns the right coset representatives of `subgroup` in `group`.
+
+### TransitiveGroupQ
+
+- `TransitiveGroupQ[group]` checks whether `group` acts transitively on its natural permutation domain.
+- `TransitiveGroupQ[group, domain]` checks whether `group` acts transitively on `domain`.
+- `TransitiveGroupQ[group, k]` checks whether `group` is `k`-transitive on its natural permutation domain.
+- `TransitiveGroupQ[group, domain, k]` checks whether `group` is `k`-transitive on `domain`.

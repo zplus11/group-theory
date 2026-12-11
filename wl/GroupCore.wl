@@ -18,7 +18,7 @@ GroupCore[group_?groupQ, subgroup_?groupQ] :=
 		 reps, buckets, tab, i, k, j, m, x,
 		 imgs, core},
 		
-		gens  = GroupGenerators[group];
+		gens = GroupGenerators[group];
 		subgroupgens = GroupGenerators[subgroup];
 		
 		(* sub must be a subgroup: *)

@@ -4,10 +4,10 @@ Get[FileNameJoin[{DirectoryName[$InputFileName], "Helpers.wl"}]];
 Get[FileNameJoin[{DirectoryName[$InputFileName], "AbelianGroupQ.wl"}]];
 
 
-GroupCyclicQ // ClearAll;
+CyclicGroupQ // ClearAll;
 
 
-GroupCyclicQ[group_?groupQ] :=
+CyclicGroupQ[group_?groupQ] :=
 	Module[
 		{gens},
 		

@@ -9,5 +9,6 @@ MultiplicativeGroup::nnarg =
 
 MultiplicativeGroup[n_Integer] :=
 	If[n < 1,
-		Message[MultiplicativeGroup::nnarg, n]; $Failed,
+		Message[MultiplicativeGroup::nnarg, n];
+			$Failed,
 		AbelianGroup @ factorUn[n]]

@@ -55,30 +55,3 @@ NormalClosure[group_?groupQ, subgroup_?groupQ] :=
 			res = normalClosure[group, gens, subgroupgens];
 			If[GroupOrder[res] === GroupOrder[subgroup],
 				(* then *) Throw @ subgroup, (* else *) Throw @ res]]]
-
-
-normalClosure[group_, gens_, seedgens_] :=
-	Catch[
-		Module[
-			{orderG, pairs, normalgens, normalclosure, queue, next, c},
-			
-			orderG = GroupOrder[group];
-			pairs = Transpose[{gens, InversePermutation /@ gens}];
-			normalgens = seedgens;
-			normalclosure = PermutationGroup[normalgens];
-			If[GroupOrder[normalclosure] === orderG, Throw @ group];
-			queue = seedgens;
-			
-			While[queue =!= {},
-				next = {};
-				Do[
-					c = PermutationProduct[pair[[1]], x, pair[[2]]];
-					If[\[Not] GroupElementQ[normalclosure, c],
-						AppendTo[normalgens, c];
-						normalclosure = PermutationGroup[normalgens];
-						If[GroupOrder[normalclosure] === orderG, Throw @ group];
-						AppendTo[next, c]],
-						{x, queue}, {pair, pairs}];
-				queue = next];
-			
-			Throw @ normalclosure]]

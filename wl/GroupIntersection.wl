@@ -6,13 +6,6 @@ Get[FileNameJoin[{DirectoryName[$InputFileName], "Helpers.wl"}]];
 GroupIntersection // ClearAll;
 
 
-GroupIntersection[group1_?groupQ, group2_?groupQ, groups__?groupQ] :=
-	Fold[
-		GroupIntersection,
-		GroupIntersection[group1, group2],
-		{groups}]
-
-
 GroupIntersection[group1_?groupQ, group2_?groupQ] :=
 	Which[
 		AllTrue[GroupGenerators[group1], GroupElementQ[group2, #] &],
@@ -23,3 +16,10 @@ GroupIntersection[group1_?groupQ, group2_?groupQ] :=
 			PermutationGroup[{Cycles[{}]}],
 		True,
 			intersect[group1, group2]]
+
+
+GroupIntersection[group1_?groupQ, group2_?groupQ, groups__?groupQ] :=
+	Fold[
+		GroupIntersection,
+		GroupIntersection[group1, group2],
+		{groups}]
