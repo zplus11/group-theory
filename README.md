@@ -2,6 +2,22 @@
 
 My contributions to the [Wolfram Function Repository](https://resources.wolframcloud.com/FunctionRepository/) related to group theoretic functionalities. The source codes for each function are available in [wl](wl/).
 
+Import all functions at once by running in Mathematica the following:
+
+```mathematica
+Scan[
+	Get,
+		FileNames["*.wl", "path/to/wl/"]]
+```
+
+Individual imports also work and all dependencies are automatically taken care of, so if you need only, say `NormalSubgroupQ`, then run
+
+```mathematica
+Get["path/to/wl/NormalSubgroupQ.wl"]
+```
+
+Below is a description and usage instructions of all functionalities.
+
 ### AbelianGroupInvariants
 
 - `AbelianGroupInvariants[group]` finds the Abelian invariants of `group`.
@@ -78,6 +94,12 @@ My contributions to the [Wolfram Function Repository](https://resources.wolframc
 ### RightCosetRepresentatives
 
 - `RightCosetRepresentatives[group, subgroup]` returns the right coset representatives of `subgroup` in `group`.
+
+### SubgroupQ
+
+- `SubgroupQ[group, subset]` tests whether `subset` is a subgroup of `group`.
+
+> `subset` must be a group object. Also, a ResourceFunction["SubgroupQ"] made by someone else already exists in the Wolfram Function Repository, but I claim that mine is exponentially faster.
 
 ### TransitiveGroupQ
 

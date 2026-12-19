@@ -79,6 +79,17 @@ orbitTrans[gens_List, b_Integer, n_Integer] :=
 		t]
 
 
+orbitsAlong[group_, base_List, n_Integer] :=
+	Module[
+		{h = group, t},
+		
+		Table[
+			t = orbitTrans[PermutationList[#, n] & /@ GroupGenerators[h], b, n];
+			h = GroupStabilizer[h, {b}];
+			t,
+			{b, base}]]
+
+
 chain[group_, n_Integer, hint_ : Automatic] :=
 	Module[
 		{c = GroupStabilizerChain[group, GroupActionBase -> hint], bb},
@@ -96,7 +107,7 @@ intersect[g1_, g2_] :=
 		n = Max[1, Cases[{GroupGenerators[g1], GroupGenerators[g2]}, _Integer, Infinity]];
 		id = Range[n];
 		{bb, go} = chain[g1, n];
-		ho = Last @ chain[g2, n, bb];
+		ho = orbitsAlong[g2, bb, n];
 		k = Length[bb];
 		
 		rec[lv_, pt_, j_, g_, u_] :=
