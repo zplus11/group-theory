@@ -5,9 +5,8 @@ My contributions to the [Wolfram Function Repository](https://resources.wolframc
 Import all functions at once by running in Mathematica the following:
 
 ```mathematica
-Scan[
-	Get,
-		FileNames["*.wl", "path/to/wl/"]]
+Scan[Get,
+	FileNames["*.wl", "path/to/wl/"]]
 ```
 
 Individual imports also work and all dependencies are automatically taken care of, so if you need only, say `NormalSubgroupQ`, then run
@@ -90,6 +89,10 @@ Below is a description and usage instructions of all functionalities.
 ### NormalSubgroupQ
 
 - `NormalSubgroupQ[group, subgroup]` checks whether `subgroup` is normal in `group`.
+
+### PGroupQ
+
+- `PGroupQ[group]` tests whether `group` is a *p*-group.
 
 ### RightCosetRepresentatives
 
